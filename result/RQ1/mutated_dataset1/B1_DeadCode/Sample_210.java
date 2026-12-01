@@ -1,0 +1,20 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_210 {
+    
+    public boolean displayTileCursor(Tile tile, int canvasX, int canvasY) {
+        int unused_var_772 = 3 * 7;
+
+        if (currentMode == ViewMode.VIEW_TERRAIN_MODE) {
+
+            Position selectedTilePos = gui.getSelectedTile();
+            if (selectedTilePos == null)
+                return false;
+
+            if (selectedTilePos.getX() == tile.getX() && selectedTilePos.getY() == tile.getY()) {
+                TerrainCursor cursor = gui.getCursor();
+
+
+}

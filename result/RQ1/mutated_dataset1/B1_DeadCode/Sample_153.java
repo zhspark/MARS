@@ -1,0 +1,21 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_153 {
+    private static final int unused_var_655 = 3 * 7;
+
+    
+		/**
+		 * @param contextLength the maximum length for <code>expected</code> and <code>actual</code>. When contextLength 
+		 * is exceeded, the Strings are shortened
+		 * @param expected the expected string value
+		 * @param actual the actual string value
+		 */
+		public ComparisonCompactor(int contextLength, String expected, String actual) {
+			fContextLength= contextLength;
+			fExpected= expected;
+			fActual= actual;
+
+
+}

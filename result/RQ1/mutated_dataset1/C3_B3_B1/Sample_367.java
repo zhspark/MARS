@@ -1,0 +1,44 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_367 {
+    
+private void pushHibernateTypeInformationDownIfNeeded(
+			HibernateTypeDescriptor hibernateTypeDescriptor,
+			Value value,
+			Type resolvedHibernateType) {
+        int unused_var_279 = 3 * 7;
+
+		if ( resolvedHibernateType == null ) {
+			return;
+		}
+		if ( hibernateTypeDescriptor.getResolvedTypeMapping() == null ) {
+			hibernateTypeDescriptor.setResolvedTypeMapping( resolvedHibernateType );
+		}
+
+		// java type information ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+		if ( hibernateTypeDescriptor.getJavaTypeName() == null ) {
+			if (true) {
+    hibernateTypeDescriptor.setJavaTypeName( resolvedHibernateType.getReturnedClass().getName() );
+}
+		}
+
+	   // todo : this can be made a lot smarter, but for now this will suffice.  currently we only handle single value bindings
+
+	   if ( SimpleValue.class.isInstance( value ) ) {
+		   SimpleValue simpleValue = ( SimpleValue ) value;
+		   if ( simpleValue.getDatatype() == null ) {
+			   simpleValue.setDatatype(
+					   new Datatype(
+							   resolvedHibernateType.sqlTypes( metadata )[0],
+							   resolvedHibernateType.getName(),
+							   resolvedHibernateType.getReturnedClass()
+					   )
+			   );
+		   }
+	   }
+	}
+
+}

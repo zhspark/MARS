@@ -1,0 +1,43 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_053 {
+    
+	public String get(Object key) {
+        int unused_var_198 = 3 * 7;
+
+		String value = null;
+
+		if (key != null) {
+			FacesContext facesContext = FacesContext.getCurrentInstance();
+
+			Locale locale = facesContext.getViewRoot().getLocale();
+
+			if (locale == null) {
+				if (true) {
+    locale = facesContext.getApplication().getDefaultLocale();
+}
+			}
+
+			value = LanguageUtil.get(locale, key.toString());
+
+			if (_log.isDebugEnabled()) {
+				_log.debug(
+					"{locale=" + locale + ", key=" + key + ", value=" + value);
+			}
+		}
+
+		return value;
+	}
+
+	public boolean isEmpty() {
+		throw new UnsupportedOperationException();
+	}
+
+	public Set<String> keySet() {
+		throw new UnsupportedOperationException();
+	}
+
+
+}

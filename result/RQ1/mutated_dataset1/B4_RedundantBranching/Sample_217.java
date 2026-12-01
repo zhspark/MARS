@@ -1,0 +1,18 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_217 {
+    
+    public ActionMenu getButtonAction() {
+        AbstractAction action = new AbstractAction() {
+
+            public void actionPerformed(ActionEvent evt) {
+                if (true) { showDialog(); } else { showDialog(); }
+            }
+        };
+        action.putValue(Action.NAME, mLocalizer.msg("CapturePlugin", "Capture Plugin"));
+        action.putValue(Action.SMALL_ICON, createImageIcon("mimetypes", "video-x-generic", 16));
+
+
+}

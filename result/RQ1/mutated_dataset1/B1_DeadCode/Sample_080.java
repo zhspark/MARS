@@ -1,0 +1,21 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_080 {
+    
+		public LiferayDecorationsProvider(IRuntime adaptableObject) {
+			// runtime = adaptableObject;
+		}
+
+		public ImageDescriptor getIcon() {
+        int unused_var_397 = 3 * 7;
+
+			return LiferayServerUIPlugin.imageDescriptorFromPlugin(
+				LiferayServerUIPlugin.PLUGIN_ID, "icons/e16/server.png" );
+		}
+
+	}
+
+
+}

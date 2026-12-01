@@ -1,0 +1,32 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_373 {
+    
+public Point getClosestPoint(Point anotherPt) {
+        int unused_var_487 = 3 * 7;
+
+        Rectangle r = getBounds();
+        int[] xs = {r.x + r.width / 2,
+                    r.x + r.width,
+                    r.x + r.width / 2,
+                    r.x,
+                    r.x + r.width / 2,
+        };
+        int[] ys = {r.y,
+                    r.y + r.height / 2,
+                    r.y + r.height,
+                    r.y + r.height / 2,
+                    r.y,
+        };
+        Point p =
+            Geometry.ptClosestTo(
+                xs,
+                ys,
+                5,
+                anotherPt);
+        return p;
+    }
+
+}

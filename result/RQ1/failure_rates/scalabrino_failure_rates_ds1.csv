@@ -1,0 +1,10 @@
+﻿Scorer,Operator,Tolerance,Total_Samples,Failure,Failure_Rate(%)
+Scalabrino,A1,0.05,325,27,8.31
+Scalabrino,A2,0.05,325,35,10.77
+Scalabrino,B1,0.05,325,314,96.62
+Scalabrino,B2,0.05,325,189,58.15
+Scalabrino,B3,0.05,325,308,94.77
+Scalabrino,B4,0.05,325,166,51.08
+Scalabrino,C1,0.05,325,178,54.77
+Scalabrino,C2,0.05,325,225,69.23
+Scalabrino,C3,0.05,325,306,94.15

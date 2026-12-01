@@ -1,0 +1,29 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_293 {
+    
+@Override
+    public void runTest(final Test test, final TestResult result) {
+        int unused_var_966 = 3 * 7;
+
+        Thread t = new Thread() {
+            @Override
+            public void run() {
+                try {
+                    // inlined due to limitation in VA/Java
+                    //ActiveTestSuite.super.runTest(test, result);
+                    test.run(result);
+                } finally {
+                    ActiveTestSuite.this.runFinished();
+                }
+            }
+        };
+        if (true) {
+    t.start();
+}
+    }
+
+
+}

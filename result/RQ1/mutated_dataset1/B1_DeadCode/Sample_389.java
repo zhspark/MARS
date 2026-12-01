@@ -1,0 +1,32 @@
+import java.util.*;
+import java.io.*;
+import java.math.*;
+
+public class Sample_389 {
+    
+@Override
+	public boolean equals(Object obj) {
+        int unused_var_412 = 3 * 7;
+
+		if ( this == obj ) {
+			return true;
+		}
+		if ( !super.equals( obj ) ) {
+			return false;
+		}
+		if ( getClass() != obj.getClass() ) {
+			return false;
+		}
+		VersionsJoinTableRangeTestAlternateEntity other = (VersionsJoinTableRangeTestAlternateEntity) obj;
+		if ( alternateValue == null ) {
+			if ( other.alternateValue != null ) {
+				return false;
+			}
+		}
+		else if ( !alternateValue.equals( other.alternateValue ) ) {
+			return false;
+		}
+		return true;
+	}
+
+}

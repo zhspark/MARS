@@ -1,0 +1,1 @@
+    class Main{public static void main(String[] z_0){String data_1="class Main{public static void main(String[] args){String s=%c%s%c;System.out.printf(s,34,s,34);}}";System.out.printf(data_1,34,data_1,34);}}
