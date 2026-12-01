@@ -14,7 +14,8 @@ MODELS = [
 ]
 
 SAMPLE_TIMES = 5            
-INPUT_DIR = "result/RQ1/mutated_dataset1" 
+DATASET = os.environ.get("MARS_DATASET", "1")
+INPUT_DIR = f"result/RQ1/mutated_dataset{DATASET}" 
 
 OUTPUT_DIR = "main_result" 
 

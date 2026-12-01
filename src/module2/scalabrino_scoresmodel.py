@@ -3,9 +3,10 @@ import os
 import csv
 import re
 
-JAR_PATH = "/Users/zzzh/Desktop/lunwen/readability/rsm.jar"
+JAR_PATH = "scalabrino_scoring_tool/rsm.jar"
 
-DATASET_ROOT = "result/RQ1/mutated_dataset1" 
+DATASET = os.environ.get("MARS_DATASET", "1")
+DATASET_ROOT = f"result/RQ1/mutated_dataset{DATASET}" 
 
 
 OUTPUT_DIR = "main_result"

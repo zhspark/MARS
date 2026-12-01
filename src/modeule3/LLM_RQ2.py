@@ -1,13 +1,14 @@
 import os
 import random
-import re  # 🌟 Added: Used for regex to extract pure JSON
+import re  
 import numpy as np
 from ollama import chat
 from pydantic import BaseModel, Field
 
 from java_ast_mutator import JavaASTMutator
 
-INPUT_DIR = "result/RQ1/mutated_dataset1"
+DATASET = os.environ.get("MARS_DATASET", "1")
+INPUT_DIR = f"result/RQ1/mutated_dataset{DATASET}"
 MODEL_NAME = "qwen2.5:7b" 
 BUDGET = 100
 MAX_FILES = 150

@@ -2,7 +2,8 @@ import os
 import pandas as pd
 import re
 
-CSV_DIR = "result/RQ1/dataset1_LLMscore" 
+DATASET = os.environ.get("MARS_DATASET", "1")
+CSV_DIR = f"result/RQ1/dataset{DATASET}_LLMscore" 
 EPSILON = 0.05
 
 def smart_load_csv(csv_path):

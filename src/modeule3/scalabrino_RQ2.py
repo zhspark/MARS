@@ -6,7 +6,8 @@ import tempfile
 import numpy as np
 from java_ast_mutator import JavaASTMutator
 
-INPUT_DIR = "result/RQ1/mutated_dataset1"
+DATASET = os.environ.get("MARS_DATASET", "1")
+INPUT_DIR = f"result/RQ1/mutated_dataset{DATASET}"
 JAR_PATH = "/Users/zzzh/Desktop/lunwen/readability/rsm.jar"
 BUDGET = 100
 MAX_FILES = 150

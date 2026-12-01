@@ -4,9 +4,10 @@ import difflib
 import re
 import csv
 
-CSV_DIR = "result/RQ1/dataset1_scalabrino_score" 
-ORIGINAL_CODE_DIR = "result/RQ1/mutated_dataset1/OC_Original" 
-MUTATE_BASE_DIR = "result/RQ1/mutated_dataset1" 
+DATASET = os.environ.get("MARS_DATASET", "1")
+CSV_DIR = f"result/RQ1/dataset{DATASET}_scalabrino_score"
+ORIGINAL_CODE_DIR = f"result/RQ1/mutated_dataset{DATASET}/OC_Original"
+MUTATE_BASE_DIR = f"result/RQ1/mutated_dataset{DATASET}"
 
 OUTPUT_DIR = "main_result"
 

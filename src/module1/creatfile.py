@@ -3,7 +3,8 @@ import shutil
 from java_ast_mutator import JavaASTMutator
 
 
-INPUT_DIR = "data/dataset1" 
+DATASET = os.environ.get("MARS_DATASET", "1")
+INPUT_DIR = f"data/dataset{DATASET}" 
 OUTPUT_ROOT = "main_result/mutated_datasets_all"
 
 def apply_a1_line_ending(source_code: str) -> str:
