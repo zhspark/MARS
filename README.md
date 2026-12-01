@@ -22,7 +22,6 @@ You need to deploy the following large language models locally using Ollama on y
 ollama pull qwen2.5:7b
 ```
 ```sh
-```sh
 ollama pull llama3.1:8b
 ```
 ```sh
