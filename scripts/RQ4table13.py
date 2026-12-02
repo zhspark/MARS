@@ -1,9 +1,9 @@
 import pandas as pd
 
 
-CSV_PATH_DS1 = "scalabrino_hunk_details_ds1.csv" 
+CSV_PATH_DS1 = "result/RQ4/scalabrino_hunk_details_ds1.csv" 
 
-CSV_PATH_DS2 = "scalabrino_hunk_details_ds2.csv" 
+CSV_PATH_DS2 = "result/RQ4/scalabrino_hunk_details_ds2.csv" 
 
 
 
