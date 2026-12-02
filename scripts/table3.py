@@ -2,7 +2,7 @@ import os
 import pandas as pd
 
 
-FOLDER_PATH = "/Users/zzzh/Desktop/codetext/mutated_datasets_all_2th/OC_Original"
+FOLDER_PATH = "data/dataset1"
 
 data = []
 
