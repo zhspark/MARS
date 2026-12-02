@@ -4,11 +4,11 @@ import pandas as pd
 import javalang
 import re
 
-SCORE_DIR = "/Users/zzzh/Desktop/codetext/experimental_data/scalabrino_sc/1" 
+SCORE_DIR = "result/RQ1/dataset1_scalabrino_score" 
 
-CODE_BASE_DIR = "/Users/zzzh/Desktop/codetext/mutated_datasets_all"
+CODE_BASE_DIR = "result/RQ1/mutated_dataset1"
 
-ORIG_CODE_DIR = "/Users/zzzh/Desktop/codetext/readability_java_samples"
+ORIG_CODE_DIR = "data/dataset1"
 
 EPSILON = 0.05
 
