@@ -2,7 +2,7 @@ import csv, subprocess, tempfile, re
 from pathlib import Path
 from collections import Counter
 
-BASE_DIR = Path("/Users/zzzh/Desktop/codetext/mutated_datasets_all_2th")
+BASE_DIR = Path("result/RQ1/mutated_dataset1")
 
 ORIGINAL_DIR = BASE_DIR / "OC_Original" 
 
