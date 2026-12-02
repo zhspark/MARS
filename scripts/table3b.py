@@ -4,10 +4,10 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2, binomtest
 
-DIR_DS1_CSV = "/Users/zzzh/Desktop/codetext/1234/LLM"
-DIR_DS2_CSV = "/Users/zzzh/Desktop/codetext/1234/LLM2"
-DIR_DS1_JAVA = "/Users/zzzh/Desktop/codetext/readability_java_samples" 
-DIR_DS2_JAVA = "/Users/zzzh/Desktop/codetext/second_java_samples"
+DIR_DS1_CSV = "result/RQ1/dataset1_LLMscore"
+DIR_DS2_CSV = "result/RQ1/dataset2_LLMscore"
+DIR_DS1_JAVA = "data/dataset1" 
+DIR_DS2_JAVA = "data/dataset2"
 EPSILON = 0.05
 
 SCORER_MAP = {
