@@ -3,7 +3,7 @@ import pandas as pd
 import re
 
 
-CSV_DIR = "/Users/zzzh/Desktop/codetext/1234/LLM"  # your path
+CSV_DIR = "result/RQ1/dataset1_LLMscore"  # your path
 
 EPSILONS = [0.01, 0.02, 0.05, 0.10, 0.15]
 
