@@ -4,7 +4,7 @@ from ollama import chat
 from pydantic import BaseModel, Field
 from scipy.stats import spearmanr
 
-DATA_DIR = "coreeval_java_data"
+DATA_DIR = "data/coreeval_java_data"
 MODEL_NAME = "llama3.1:8b"  # Your model name
 
 class ReadabilityScore(BaseModel):
