@@ -102,8 +102,8 @@ class JavaASTMutator:
         
         return self._apply_edits(source_bytes, edits) if edits else source_code
 
-# ================= 主程序 =================
-INPUT_DIR = "readability_java_samples" 
+
+INPUT_DIR = "data/dataset1" 
 OUTPUT_DIR = "paired_ablation_dataset"
 MANIFEST_CSV = "paired_ablation_manifest.csv"
 TARGET_GROUPS = 200
