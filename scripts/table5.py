@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 import random
 
 
-INPUT_DIR = "readability_java_samples"  # Your original code folder
+INPUT_DIR = "data/dataset1"  # Your original code folder
 MODEL_NAME = "gemma2:9b"               # Your model
 SAMPLE_SIZE = 60                       
 
